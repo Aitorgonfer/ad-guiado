@@ -1,0 +1,6 @@
+# Copia este fichero como 'rodadura.restaurar' y pon tus credenciales de administrador
+bd.url=jdbc:postgresql://localhost:5432/rodadura
+bd.usuario=admin_rodadura
+bd.clave=PON_AQUI_TU_CLAVE
+bd.script=recursos/rodadura.sql
+bd.permisos=recursos/permisosRodadura.sql

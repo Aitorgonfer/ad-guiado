@@ -1,0 +1,4 @@
+# Copia este fichero como 'cine.properties' y pon tus credenciales reales
+bd.url=jdbc:postgresql://localhost:5432/cine
+bd.usuario=app_cine
+bd.clave=PON_AQUI_TU_CLAVE

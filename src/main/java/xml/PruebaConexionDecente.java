@@ -18,7 +18,7 @@ public class PruebaConexionDecente {
         Properties props = new Properties();
 
         // Leer el fichero bd.properties desde la raíz del proyecto
-        try (InputStream in = Files.newInputStream(Path.of("bd.properties"))) {
+        try (InputStream in = Files.newInputStream(Path.of("centrofp.properties"))) {
             props.load(in);
         } catch (IOException e) {
             System.err.println("No se pudo leer bd.properties (¿copiaste bd.properties.plantilla?): " + e.getMessage());

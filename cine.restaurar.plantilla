@@ -1,0 +1,6 @@
+# Copia este fichero como 'cine.restaurar' y pon tus credenciales de administrador
+bd.url=jdbc:postgresql://localhost:5432/cine
+bd.usuario=admin_cines
+bd.clave=PON_AQUI_TU_CLAVE
+bd.script=recursos/cine.sql
+bd.permisos=recursos/permisosCine.sql

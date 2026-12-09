@@ -1,0 +1,4 @@
+# Copia este fichero como 'rodadura.properties' y pon tus credenciales reales
+bd.url=jdbc:postgresql://localhost:5432/rodadura
+bd.usuario=app_rodadura
+bd.clave=PON_AQUI_TU_CLAVE
