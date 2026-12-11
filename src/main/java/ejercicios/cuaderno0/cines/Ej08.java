@@ -1,4 +1,4 @@
-package cines;
+package ejercicios.cuaderno0.cines;
 
 import java.sql.Connection;
 import java.sql.ResultSet;

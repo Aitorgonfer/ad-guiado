@@ -1,4 +1,4 @@
-package cines;
+package ejercicios.cuaderno0.cines;
 
 import java.io.IOException;
 import java.io.Reader;

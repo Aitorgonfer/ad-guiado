@@ -1,4 +1,4 @@
-package ejercicios.cuaderno0;
+package ejercicios.cuaderno0.AD;
 
 import java.io.IOException;
 import java.nio.file.FileAlreadyExistsException;

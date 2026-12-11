@@ -18,7 +18,7 @@ public class PruebaConexionDecente {
 		Properties props = new Properties();
 
 		// Leer el fichero bd.properties desde la raíz del proyecto
-		try (InputStream in = Files.newInputStream(Path.of("cine.properties"))) {
+		try (InputStream in = Files.newInputStream(Path.of("rodadura.properties"))) {
 			props.load(in);
 		} catch (IOException e) {
 			System.err.println("No se pudo leer bd.properties (¿copiaste bd.properties.plantilla?): " + e.getMessage());
@@ -32,10 +32,10 @@ public class PruebaConexionDecente {
 		// Conectar y lanzar la consulta
 		try (Connection cn = DriverManager.getConnection(url, usuario, clave);
 				Statement st = cn.createStatement();
-				ResultSet rs = st.executeQuery("SELECT count(*) FROM pelicula")) {
+				ResultSet rs = st.executeQuery("SELECT count(*) FROM cliente")) {
 
 			if (rs.next()) {
-				System.out.println("Películas: " + rs.getInt(1));
+				System.out.println("Clientes: " + rs.getInt(1));
 			}
 
 		} catch (SQLException e) {

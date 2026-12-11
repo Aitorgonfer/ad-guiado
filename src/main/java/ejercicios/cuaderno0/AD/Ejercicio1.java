@@ -1,4 +1,4 @@
-package ejercicios.cuaderno0;
+package ejercicios.cuaderno0.AD;
 
 public class Ejercicio1 {
 
